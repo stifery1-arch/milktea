@@ -1,60 +1,10 @@
 {
-  "updated": "2026-11-27T17:09:59.539Z",
+  "updated": "2026-11-29T22:01:30.213Z",
   "authors": [
     {
       "mid": 1997403556,
       "name": "AI搅拌手",
       "videos": [
-        {
-          "bvid": "BV1pe1WzTEWM",
-          "title": "Minimax H3导演台云端镜像大更新：ComfyUI本体更新、插件更新、工作流更新！一个Minimax H3全能工作流，玩转Minimax，音画同步、文生视",
-          "duration": "02:50",
-          "url": "https://www.bilibili.com/video/BV1pe1WzTEWM/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV1pe1WzTEWM&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV1pe1WzTEWM.webp",
-          "created": 1795767068,
-          "play": 1097
-        },
-        {
-          "bvid": "BV1eY1szdEb2",
-          "title": "这可能是最强的MinimaxH3角色替换了，既可换人，也可以换道具！导演大师-角色替换Pro版发布，可换人换物！",
-          "duration": "05:25",
-          "url": "https://www.bilibili.com/video/BV1eY1szdEb2/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV1eY1szdEb2&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV1eY1szdEb2.webp",
-          "created": 1795752021,
-          "play": 1382
-        },
-        {
-          "bvid": "BV1SdymzLEqV",
-          "title": "他真的太优雅啦！“韩立与王蝉”【非凡之爱】",
-          "duration": "01:11",
-          "url": "https://www.bilibili.com/video/BV1SdymzLEqV/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV1SdymzLEqV&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV1SdymzLEqV.webp",
-          "created": 1795684103,
-          "play": 961
-        },
-        {
-          "bvid": "BV1g5ymz5EwL",
-          "title": "再见！RunningHub，我清空了所有工作流！由于个人精力有限，停止维护和更新发布在 RunningHub 平台上的所有工作流。",
-          "duration": "01:05",
-          "url": "https://www.bilibili.com/video/BV1g5ymz5EwL/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV1g5ymz5EwL&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV1g5ymz5EwL.webp",
-          "created": 1795661251,
-          "play": 6314
-        },
-        {
-          "bvid": "BV16ry6zkEMZ",
-          "title": "Minimax H3导演台低显存性能优化、解决SelfLift采样+段间引导问题！一个Minimax H3全能工作流，玩转Minimax，音画同步、文生视频、图",
-          "duration": "03:13",
-          "url": "https://www.bilibili.com/video/BV16ry6zkEMZ/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV16ry6zkEMZ&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV16ry6zkEMZ.webp",
-          "created": 1795595627,
-          "play": 2967
-        },
         {
           "bvid": "BV1HZyDzrEVY",
           "title": "导演大师角色替换功能正式发布，支持Mac、Windows！导演大师-从选题、剧本、分镜、提示词到视频的全流程导演专用Agent智能体！",
@@ -63,7 +13,7 @@
           "embed": "https://player.bilibili.com/player.html?bvid=BV1HZyDzrEVY&high_quality=1&danmaku=0",
           "cover": "videos/bilibili/BV1HZyDzrEVY.webp",
           "created": 1795428378,
-          "play": 2043
+          "play": 2169
         }
       ]
     }
