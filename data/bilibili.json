@@ -1,10 +1,30 @@
 {
-  "updated": "2026-12-02T01:01:31.253Z",
+  "updated": "2026-12-02T23:45:45.315Z",
   "authors": [
     {
       "mid": 1997403556,
       "name": "AI搅拌手",
       "videos": [
+        {
+          "bvid": "BV13D1kzMEps",
+          "title": "Minimax H3导演台云支持单独设置声音生成的方式、导演包导入bug修复！一个Minimax H3全能工作流，玩转Minimax，音画同步、文生视频、图生视",
+          "duration": "02:40",
+          "url": "https://www.bilibili.com/video/BV13D1kzMEps/",
+          "embed": "https://player.bilibili.com/player.html?bvid=BV13D1kzMEps&high_quality=1&danmaku=0",
+          "cover": "videos/bilibili/BV13D1kzMEps.webp",
+          "created": 1796205804,
+          "play": 1008
+        },
+        {
+          "bvid": "BV1NF1rzWEjC",
+          "title": "二创神器！换人、换道具、换音色、换台词，一次性全搞定！最强MinimaxH3角色替换发布！",
+          "duration": "05:38",
+          "url": "https://www.bilibili.com/video/BV1NF1rzWEjC/",
+          "embed": "https://player.bilibili.com/player.html?bvid=BV1NF1rzWEjC&high_quality=1&danmaku=0",
+          "cover": "videos/bilibili/BV1NF1rzWEjC.webp",
+          "created": 1796187359,
+          "play": 1534
+        },
         {
           "bvid": "BV1cB1vzPEzi",
           "title": "怎么快速抢到云端镜像GPU资源？ 抢卡大师！ 下载、安装和使用方法！",
@@ -13,7 +33,7 @@
           "embed": "https://player.bilibili.com/player.html?bvid=BV1cB1vzPEzi&high_quality=1&danmaku=0",
           "cover": "videos/bilibili/BV1cB1vzPEzi.webp",
           "created": 1796115161,
-          "play": 643
+          "play": 770
         },
         {
           "bvid": "BV1SF1ezgEVa",
@@ -23,7 +43,7 @@
           "embed": "https://player.bilibili.com/player.html?bvid=BV1SF1ezgEVa&high_quality=1&danmaku=0",
           "cover": "videos/bilibili/BV1SF1ezgEVa.webp",
           "created": 1796098794,
-          "play": 743
+          "play": 835
         },
         {
           "bvid": "BV1pe1WzTEWM",
@@ -33,7 +53,7 @@
           "embed": "https://player.bilibili.com/player.html?bvid=BV1pe1WzTEWM&high_quality=1&danmaku=0",
           "cover": "videos/bilibili/BV1pe1WzTEWM.webp",
           "created": 1795767068,
-          "play": 3165
+          "play": 3373
         },
         {
           "bvid": "BV1eY1szdEb2",
@@ -43,27 +63,7 @@
           "embed": "https://player.bilibili.com/player.html?bvid=BV1eY1szdEb2&high_quality=1&danmaku=0",
           "cover": "videos/bilibili/BV1eY1szdEb2.webp",
           "created": 1795752021,
-          "play": 2458
-        },
-        {
-          "bvid": "BV1SdymzLEqV",
-          "title": "他真的太优雅啦！“韩立与王蝉”【非凡之爱】",
-          "duration": "01:11",
-          "url": "https://www.bilibili.com/video/BV1SdymzLEqV/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV1SdymzLEqV&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV1SdymzLEqV.webp",
-          "created": 1795684103,
-          "play": 1099
-        },
-        {
-          "bvid": "BV1g5ymz5EwL",
-          "title": "再见！RunningHub，我清空了所有工作流！由于个人精力有限，停止维护和更新发布在 RunningHub 平台上的所有工作流。",
-          "duration": "01:05",
-          "url": "https://www.bilibili.com/video/BV1g5ymz5EwL/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV1g5ymz5EwL&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV1g5ymz5EwL.webp",
-          "created": 1795661251,
-          "play": 8786
+          "play": 2557
         }
       ]
     }
