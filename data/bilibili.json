@@ -1,20 +1,10 @@
 {
-  "updated": "2026-12-02T23:45:45.315Z",
+  "updated": "2026-12-03T23:27:25.902Z",
   "authors": [
     {
       "mid": 1997403556,
       "name": "AI搅拌手",
       "videos": [
-        {
-          "bvid": "BV13D1kzMEps",
-          "title": "Minimax H3导演台云支持单独设置声音生成的方式、导演包导入bug修复！一个Minimax H3全能工作流，玩转Minimax，音画同步、文生视频、图生视",
-          "duration": "02:40",
-          "url": "https://www.bilibili.com/video/BV13D1kzMEps/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV13D1kzMEps&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV13D1kzMEps.webp",
-          "created": 1796205804,
-          "play": 1008
-        },
         {
           "bvid": "BV1NF1rzWEjC",
           "title": "二创神器！换人、换道具、换音色、换台词，一次性全搞定！最强MinimaxH3角色替换发布！",
@@ -23,47 +13,7 @@
           "embed": "https://player.bilibili.com/player.html?bvid=BV1NF1rzWEjC&high_quality=1&danmaku=0",
           "cover": "videos/bilibili/BV1NF1rzWEjC.webp",
           "created": 1796187359,
-          "play": 1534
-        },
-        {
-          "bvid": "BV1cB1vzPEzi",
-          "title": "怎么快速抢到云端镜像GPU资源？ 抢卡大师！ 下载、安装和使用方法！",
-          "duration": "05:14",
-          "url": "https://www.bilibili.com/video/BV1cB1vzPEzi/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV1cB1vzPEzi&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV1cB1vzPEzi.webp",
-          "created": 1796115161,
-          "play": 770
-        },
-        {
-          "bvid": "BV1SF1ezgEVa",
-          "title": "云端镜像抢不到卡？ 试试抢卡大师，多家平台同时抢！ 同时管理多家云端镜像和GPU实例！",
-          "duration": "06:26",
-          "url": "https://www.bilibili.com/video/BV1SF1ezgEVa/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV1SF1ezgEVa&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV1SF1ezgEVa.webp",
-          "created": 1796098794,
-          "play": 835
-        },
-        {
-          "bvid": "BV1pe1WzTEWM",
-          "title": "Minimax H3导演台云端镜像大更新：ComfyUI本体更新、插件更新、工作流更新！一个Minimax H3全能工作流，玩转Minimax，音画同步、文生视",
-          "duration": "02:50",
-          "url": "https://www.bilibili.com/video/BV1pe1WzTEWM/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV1pe1WzTEWM&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV1pe1WzTEWM.webp",
-          "created": 1795767068,
-          "play": 3373
-        },
-        {
-          "bvid": "BV1eY1szdEb2",
-          "title": "这可能是最强的MinimaxH3角色替换了，既可换人，也可以换道具！导演大师-角色替换Pro版发布，可换人换物！",
-          "duration": "05:25",
-          "url": "https://www.bilibili.com/video/BV1eY1szdEb2/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV1eY1szdEb2&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV1eY1szdEb2.webp",
-          "created": 1795752021,
-          "play": 2557
+          "play": 1929
         }
       ]
     }
