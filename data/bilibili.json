@@ -1,10 +1,50 @@
 {
-  "updated": "2026-12-03T23:27:25.902Z",
+  "updated": "2026-12-05T21:05:15.471Z",
   "authors": [
     {
       "mid": 1997403556,
       "name": "AI搅拌手",
       "videos": [
+        {
+          "bvid": "BV1fGkpzDE99",
+          "title": "白凝啊白凝~韩立断不了情根",
+          "duration": "00:25",
+          "url": "https://www.bilibili.com/video/BV1fGkpzDE99/",
+          "embed": "https://player.bilibili.com/player.html?bvid=BV1fGkpzDE99&high_quality=1&danmaku=0",
+          "cover": "videos/bilibili/BV1fGkpzDE99.webp",
+          "created": 1796373201,
+          "play": 1854
+        },
+        {
+          "bvid": "BV1QKkyzNEon",
+          "title": "白凝和至阳真人 天下第一好",
+          "duration": "00:49",
+          "url": "https://www.bilibili.com/video/BV1QKkyzNEon/",
+          "embed": "https://player.bilibili.com/player.html?bvid=BV1QKkyzNEon&high_quality=1&danmaku=0",
+          "cover": "videos/bilibili/BV1QKkyzNEon.webp",
+          "created": 1796294160,
+          "play": 3110
+        },
+        {
+          "bvid": "BV1QdkqzmEq3",
+          "title": "影视二创逆天神器！换人、换道具、换音色、换台词，一次性全搞定！最强MinimaxH3角色替换发布！",
+          "duration": "06:26",
+          "url": "https://www.bilibili.com/video/BV1QdkqzmEq3/",
+          "embed": "https://player.bilibili.com/player.html?bvid=BV1QdkqzmEq3&high_quality=1&danmaku=0",
+          "cover": "videos/bilibili/BV1QdkqzmEq3.webp",
+          "created": 1796257631,
+          "play": 3361
+        },
+        {
+          "bvid": "BV13D1kzMEps",
+          "title": "Minimax H3导演台云支持单独设置声音生成的方式、导演包导入bug修复！一个Minimax H3全能工作流，玩转Minimax，音画同步、文生视频、图生视",
+          "duration": "02:40",
+          "url": "https://www.bilibili.com/video/BV13D1kzMEps/",
+          "embed": "https://player.bilibili.com/player.html?bvid=BV13D1kzMEps&high_quality=1&danmaku=0",
+          "cover": "videos/bilibili/BV13D1kzMEps.webp",
+          "created": 1796205804,
+          "play": 1806
+        },
         {
           "bvid": "BV1NF1rzWEjC",
           "title": "二创神器！换人、换道具、换音色、换台词，一次性全搞定！最强MinimaxH3角色替换发布！",
@@ -13,7 +53,17 @@
           "embed": "https://player.bilibili.com/player.html?bvid=BV1NF1rzWEjC&high_quality=1&danmaku=0",
           "cover": "videos/bilibili/BV1NF1rzWEjC.webp",
           "created": 1796187359,
-          "play": 1929
+          "play": 2411
+        },
+        {
+          "bvid": "BV1cB1vzPEzi",
+          "title": "怎么快速抢到云端镜像GPU资源？ 抢卡大师！ 下载、安装和使用方法！",
+          "duration": "05:14",
+          "url": "https://www.bilibili.com/video/BV1cB1vzPEzi/",
+          "embed": "https://player.bilibili.com/player.html?bvid=BV1cB1vzPEzi&high_quality=1&danmaku=0",
+          "cover": "videos/bilibili/BV1cB1vzPEzi.webp",
+          "created": 1796115161,
+          "play": 855
         }
       ]
     }
