@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T02:55:57.920Z",
+  "updated": "2026-12-06T11:23:22.613Z",
   "authors": [
     {
       "mid": 1997403556,
@@ -13,7 +13,7 @@
           "embed": "https://player.bilibili.com/player.html?bvid=BV1NF1rzWEjC&high_quality=1&danmaku=0",
           "cover": "videos/bilibili/BV1NF1rzWEjC.webp",
           "created": 1796187359,
-          "play": 2429
+          "play": 2473
         }
       ]
     }
