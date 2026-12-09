@@ -1,19 +1,69 @@
 {
-  "updated": "2026-12-06T11:23:22.613Z",
+  "updated": "2026-12-09T23:00:44.123Z",
   "authors": [
     {
       "mid": 1997403556,
       "name": "AI搅拌手",
       "videos": [
         {
-          "bvid": "BV1NF1rzWEjC",
-          "title": "二创神器！换人、换道具、换音色、换台词，一次性全搞定！最强MinimaxH3角色替换发布！",
-          "duration": "05:38",
-          "url": "https://www.bilibili.com/video/BV1NF1rzWEjC/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV1NF1rzWEjC&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV1NF1rzWEjC.webp",
-          "created": 1796187359,
-          "play": 2473
+          "bvid": "BV1pECvzFEq2",
+          "title": "图片高清放大新王登基： Kandinsky-ImageSR， 同时支持视频的高清放大！",
+          "duration": "02:41",
+          "url": "https://www.bilibili.com/video/BV1pECvzFEq2/",
+          "embed": "https://player.bilibili.com/player.html?bvid=BV1pECvzFEq2&high_quality=1&danmaku=0",
+          "cover": "videos/bilibili/BV1pECvzFEq2.webp",
+          "created": 1796787621,
+          "play": 1181
+        },
+        {
+          "bvid": "BV1CDkfzhE2X",
+          "title": "Minimax H3导演台云端镜像新增了晨羽智云，开箱即用！一个Minimax H3全能工作流，玩转Minimax！",
+          "duration": "02:28",
+          "url": "https://www.bilibili.com/video/BV1CDkfzhE2X/",
+          "embed": "https://player.bilibili.com/player.html?bvid=BV1CDkfzhE2X&high_quality=1&danmaku=0",
+          "cover": "videos/bilibili/BV1CDkfzhE2X.webp",
+          "created": 1796702537,
+          "play": 1146
+        },
+        {
+          "bvid": "BV1FTkXzqEnC",
+          "title": "她她？她这是干什么呀？！He Tui～",
+          "duration": "00:28",
+          "url": "https://www.bilibili.com/video/BV1FTkXzqEnC/",
+          "embed": "https://player.bilibili.com/player.html?bvid=BV1FTkXzqEnC&high_quality=1&danmaku=0",
+          "cover": "videos/bilibili/BV1FTkXzqEnC.webp",
+          "created": 1796643168,
+          "play": 778
+        },
+        {
+          "bvid": "BV1QpkXzxEEi",
+          "title": "Minimax H3导演台云端新增去水印、去字幕、去花字工作流！一个Minimax H3全能工作流，玩转Minimax，音画同步、文生视频、图生视频、首尾帧、参",
+          "duration": "01:25",
+          "url": "https://www.bilibili.com/video/BV1QpkXzxEEi/",
+          "embed": "https://player.bilibili.com/player.html?bvid=BV1QpkXzxEEi&high_quality=1&danmaku=0",
+          "cover": "videos/bilibili/BV1QpkXzxEEi.webp",
+          "created": 1796637324,
+          "play": 872
+        },
+        {
+          "bvid": "BV1AokSziEnU",
+          "title": "影视二创必备神器：视频去水印、去字幕、去花字，导演大师一次性全搞定！",
+          "duration": "03:15",
+          "url": "https://www.bilibili.com/video/BV1AokSziEnU/",
+          "embed": "https://player.bilibili.com/player.html?bvid=BV1AokSziEnU&high_quality=1&danmaku=0",
+          "cover": "videos/bilibili/BV1AokSziEnU.webp",
+          "created": 1796631965,
+          "play": 784
+        },
+        {
+          "bvid": "BV1TkkmzMEyD",
+          "title": "Minimax H3导演台云接入Viggle Remake，一键去水印、去字幕！一个Minimax H3全能工作流，玩转Minimax，音画同步、文生视频、图生",
+          "duration": "04:57",
+          "url": "https://www.bilibili.com/video/BV1TkkmzMEyD/",
+          "embed": "https://player.bilibili.com/player.html?bvid=BV1TkkmzMEyD&high_quality=1&danmaku=0",
+          "cover": "videos/bilibili/BV1TkkmzMEyD.webp",
+          "created": 1796617586,
+          "play": 1733
         }
       ]
     }
