@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T23:00:44.123Z",
+  "updated": "2026-12-10T12:43:06.294Z",
   "authors": [
     {
       "mid": 1997403556,
@@ -13,57 +13,7 @@
           "embed": "https://player.bilibili.com/player.html?bvid=BV1pECvzFEq2&high_quality=1&danmaku=0",
           "cover": "videos/bilibili/BV1pECvzFEq2.webp",
           "created": 1796787621,
-          "play": 1181
-        },
-        {
-          "bvid": "BV1CDkfzhE2X",
-          "title": "Minimax H3导演台云端镜像新增了晨羽智云，开箱即用！一个Minimax H3全能工作流，玩转Minimax！",
-          "duration": "02:28",
-          "url": "https://www.bilibili.com/video/BV1CDkfzhE2X/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV1CDkfzhE2X&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV1CDkfzhE2X.webp",
-          "created": 1796702537,
-          "play": 1146
-        },
-        {
-          "bvid": "BV1FTkXzqEnC",
-          "title": "她她？她这是干什么呀？！He Tui～",
-          "duration": "00:28",
-          "url": "https://www.bilibili.com/video/BV1FTkXzqEnC/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV1FTkXzqEnC&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV1FTkXzqEnC.webp",
-          "created": 1796643168,
-          "play": 778
-        },
-        {
-          "bvid": "BV1QpkXzxEEi",
-          "title": "Minimax H3导演台云端新增去水印、去字幕、去花字工作流！一个Minimax H3全能工作流，玩转Minimax，音画同步、文生视频、图生视频、首尾帧、参",
-          "duration": "01:25",
-          "url": "https://www.bilibili.com/video/BV1QpkXzxEEi/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV1QpkXzxEEi&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV1QpkXzxEEi.webp",
-          "created": 1796637324,
-          "play": 872
-        },
-        {
-          "bvid": "BV1AokSziEnU",
-          "title": "影视二创必备神器：视频去水印、去字幕、去花字，导演大师一次性全搞定！",
-          "duration": "03:15",
-          "url": "https://www.bilibili.com/video/BV1AokSziEnU/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV1AokSziEnU&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV1AokSziEnU.webp",
-          "created": 1796631965,
-          "play": 784
-        },
-        {
-          "bvid": "BV1TkkmzMEyD",
-          "title": "Minimax H3导演台云接入Viggle Remake，一键去水印、去字幕！一个Minimax H3全能工作流，玩转Minimax，音画同步、文生视频、图生",
-          "duration": "04:57",
-          "url": "https://www.bilibili.com/video/BV1TkkmzMEyD/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV1TkkmzMEyD&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV1TkkmzMEyD.webp",
-          "created": 1796617586,
-          "play": 1733
+          "play": 1452
         }
       ]
     }
