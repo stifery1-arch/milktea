@@ -1,10 +1,60 @@
 {
-  "updated": "2026-12-16T04:03:03.311Z",
+  "updated": "2026-12-16T15:45:38.170Z",
   "authors": [
     {
       "mid": 1997403556,
       "name": "AI搅拌手",
       "videos": [
+        {
+          "bvid": "BV1XXm1znEAE",
+          "title": "本地音乐创作自由啦！支持音乐自由创作和翻唱，全自动搞定！导演大师发布音乐创作新玩法儿！",
+          "duration": "09:17",
+          "url": "https://www.bilibili.com/video/BV1XXm1znEAE/",
+          "embed": "https://player.bilibili.com/player.html?bvid=BV1XXm1znEAE&high_quality=1&danmaku=0",
+          "cover": "videos/bilibili/BV1XXm1znEAE.webp",
+          "created": 1797406721,
+          "play": 705
+        },
+        {
+          "bvid": "BV1oBCDzhENZ",
+          "title": "开源版Suno？ 极简音乐创作、翻唱工作流，YuE2，支持单人、多人合唱！",
+          "duration": "03:35",
+          "url": "https://www.bilibili.com/video/BV1oBCDzhENZ/",
+          "embed": "https://player.bilibili.com/player.html?bvid=BV1oBCDzhENZ&high_quality=1&danmaku=0",
+          "cover": "videos/bilibili/BV1oBCDzhENZ.webp",
+          "created": 1797219837,
+          "play": 1351
+        },
+        {
+          "bvid": "BV1xjyFzqEEa",
+          "title": "抢卡大师已支持抢占晨羽智云GPU资源！怎么快速抢到云端镜像GPU资源？ 抢卡大师！",
+          "duration": "02:42",
+          "url": "https://www.bilibili.com/video/BV1xjyFzqEEa/",
+          "embed": "https://player.bilibili.com/player.html?bvid=BV1xjyFzqEEa&high_quality=1&danmaku=0",
+          "cover": "videos/bilibili/BV1xjyFzqEEa.webp",
+          "created": 1797035995,
+          "play": 944
+        },
+        {
+          "bvid": "BV1vzCtzaEUq",
+          "title": "实测了3天Tela，真那么好吗？说点Tela的问题！",
+          "duration": "05:02",
+          "url": "https://www.bilibili.com/video/BV1vzCtzaEUq/",
+          "embed": "https://player.bilibili.com/player.html?bvid=BV1vzCtzaEUq&high_quality=1&danmaku=0",
+          "cover": "videos/bilibili/BV1vzCtzaEUq.webp",
+          "created": 1796981284,
+          "play": 12500
+        },
+        {
+          "bvid": "BV1EsCWzxEbu",
+          "title": "感谢大家！MinimaxH3导演台Star数破3000啦！位列ComfyUI插件总排行第18！一个Minimax H3全能工作流，玩转Minimax，音画同步、",
+          "duration": "03:03",
+          "url": "https://www.bilibili.com/video/BV1EsCWzxEbu/",
+          "embed": "https://player.bilibili.com/player.html?bvid=BV1EsCWzxEbu&high_quality=1&danmaku=0",
+          "cover": "videos/bilibili/BV1EsCWzxEbu.webp",
+          "created": 1796963319,
+          "play": 2877
+        },
         {
           "bvid": "BV1pECvzFEq2",
           "title": "图片高清放大新王登基： Kandinsky-ImageSR， 同时支持视频的高清放大！",
@@ -13,7 +63,7 @@
           "embed": "https://player.bilibili.com/player.html?bvid=BV1pECvzFEq2&high_quality=1&danmaku=0",
           "cover": "videos/bilibili/BV1pECvzFEq2.webp",
           "created": 1796787621,
-          "play": 1909
+          "play": 1936
         }
       ]
     }
