@@ -1,50 +1,10 @@
 {
-  "updated": "2026-12-23T20:24:46.638Z",
+  "updated": "2026-12-24T08:12:57.471Z",
   "authors": [
     {
       "mid": 1997403556,
       "name": "AI搅拌手",
       "videos": [
-        {
-          "bvid": "BV1DVUQzNE7w",
-          "title": "【导演大师】 调用第三方MinimaxH3的API生成视频的方法！ 导演大师-从选题、剧本、分镜、提示词到视频的全流程导演专用Agent智能体！",
-          "duration": "02:50",
-          "url": "https://www.bilibili.com/video/BV1DVUQzNE7w/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV1DVUQzNE7w&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV1DVUQzNE7w.webp",
-          "created": 1798016489,
-          "play": 555
-        },
-        {
-          "bvid": "BV14iUUzXE73",
-          "title": "【导演大师】 调用MinimaxH3官方API的方法，明码标价，按量计费！ 导演大师-从选题、剧本、分镜、提示词到视频的全流程导演专用Agent智能体！",
-          "duration": "03:19",
-          "url": "https://www.bilibili.com/video/BV14iUUzXE73/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV14iUUzXE73&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV14iUUzXE73.webp",
-          "created": 1798006567,
-          "play": 667
-        },
-        {
-          "bvid": "BV1qySNzHEiR",
-          "title": "影视二创最强角色替换发布，改剧本、换人、换道具、换台词，自动化搞定！导演大师重磅更新！",
-          "duration": "06:40",
-          "url": "https://www.bilibili.com/video/BV1qySNzHEiR/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV1qySNzHEiR&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV1qySNzHEiR.webp",
-          "created": 1797913779,
-          "play": 2023
-        },
-        {
-          "bvid": "BV1XXm1znEAE",
-          "title": "本地音乐创作自由啦！支持音乐自由创作和翻唱，全自动搞定！导演大师发布音乐创作新玩法儿！",
-          "duration": "09:17",
-          "url": "https://www.bilibili.com/video/BV1XXm1znEAE/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV1XXm1znEAE&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV1XXm1znEAE.webp",
-          "created": 1797406721,
-          "play": 2705
-        },
         {
           "bvid": "BV1oBCDzhENZ",
           "title": "开源版Suno？ 极简音乐创作、翻唱工作流，YuE2，支持单人、多人合唱！",
@@ -53,17 +13,7 @@
           "embed": "https://player.bilibili.com/player.html?bvid=BV1oBCDzhENZ&high_quality=1&danmaku=0",
           "cover": "videos/bilibili/BV1oBCDzhENZ.webp",
           "created": 1797219837,
-          "play": 1661
-        },
-        {
-          "bvid": "BV1xjyFzqEEa",
-          "title": "抢卡大师已支持抢占晨羽智云GPU资源！怎么快速抢到云端镜像GPU资源？ 抢卡大师！",
-          "duration": "02:42",
-          "url": "https://www.bilibili.com/video/BV1xjyFzqEEa/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV1xjyFzqEEa&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV1xjyFzqEEa.webp",
-          "created": 1797035995,
-          "play": 1049
+          "play": 1668
         }
       ]
     }
