@@ -1,60 +1,10 @@
 {
-  "updated": "2026-12-29T03:26:57.319Z",
+  "updated": "2026-12-30T08:56:21.488Z",
   "authors": [
     {
       "mid": 1997403556,
       "name": "AI搅拌手",
       "videos": [
-        {
-          "bvid": "BV1ov2WzbEPN",
-          "title": "【导演大师】 通过Muse生成视频的配置和使用方法！ 导演大师-短漫剧全流程制作工作台，含全套SKill，超低显存自动化做漫剧 ！",
-          "duration": "02:36",
-          "url": "https://www.bilibili.com/video/BV1ov2WzbEPN/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV1ov2WzbEPN&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV1ov2WzbEPN.webp",
-          "created": 1798428980,
-          "play": 1188
-        },
-        {
-          "bvid": "BV14bSTzgECk",
-          "title": "Tela短漫剧工作台重磅发布，全套短漫剧SKill，超低显存自动化做漫剧，只需要花点电费！",
-          "duration": "08:41",
-          "url": "https://www.bilibili.com/video/BV14bSTzgECk/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV14bSTzgECk&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV14bSTzgECk.webp",
-          "created": 1798191401,
-          "play": 3790
-        },
-        {
-          "bvid": "BV1DVUQzNE7w",
-          "title": "【导演大师】 调用第三方MinimaxH3的API生成视频的方法！ 导演大师-从选题、剧本、分镜、提示词到视频的全流程导演专用Agent智能体！",
-          "duration": "02:50",
-          "url": "https://www.bilibili.com/video/BV1DVUQzNE7w/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV1DVUQzNE7w&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV1DVUQzNE7w.webp",
-          "created": 1798016489,
-          "play": 1354
-        },
-        {
-          "bvid": "BV14iUUzXE73",
-          "title": "【导演大师】 调用MinimaxH3官方API的方法，明码标价，按量计费！ 导演大师-从选题、剧本、分镜、提示词到视频的全流程导演专用Agent智能体！",
-          "duration": "03:19",
-          "url": "https://www.bilibili.com/video/BV14iUUzXE73/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV14iUUzXE73&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV14iUUzXE73.webp",
-          "created": 1798006567,
-          "play": 1141
-        },
-        {
-          "bvid": "BV1qySNzHEiR",
-          "title": "影视二创最强角色替换发布，改剧本、换人、换道具、换台词，自动化搞定！导演大师重磅更新！",
-          "duration": "06:40",
-          "url": "https://www.bilibili.com/video/BV1qySNzHEiR/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV1qySNzHEiR&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV1qySNzHEiR.webp",
-          "created": 1797913779,
-          "play": 2492
-        },
         {
           "bvid": "BV1XXm1znEAE",
           "title": "本地音乐创作自由啦！支持音乐自由创作和翻唱，全自动搞定！导演大师发布音乐创作新玩法儿！",
@@ -63,7 +13,7 @@
           "embed": "https://player.bilibili.com/player.html?bvid=BV1XXm1znEAE&high_quality=1&danmaku=0",
           "cover": "videos/bilibili/BV1XXm1znEAE.webp",
           "created": 1797406721,
-          "play": 3306
+          "play": 3414
         }
       ]
     }
