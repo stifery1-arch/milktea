@@ -1,19 +1,69 @@
 {
-  "updated": "2026-12-30T08:56:21.488Z",
+  "updated": "2026-12-31T19:26:53.194Z",
   "authors": [
     {
       "mid": 1997403556,
       "name": "AI搅拌手",
       "videos": [
         {
-          "bvid": "BV1XXm1znEAE",
-          "title": "本地音乐创作自由啦！支持音乐自由创作和翻唱，全自动搞定！导演大师发布音乐创作新玩法儿！",
-          "duration": "09:17",
-          "url": "https://www.bilibili.com/video/BV1XXm1znEAE/",
-          "embed": "https://player.bilibili.com/player.html?bvid=BV1XXm1znEAE&high_quality=1&danmaku=0",
-          "cover": "videos/bilibili/BV1XXm1znEAE.webp",
-          "created": 1797406721,
-          "play": 3414
+          "bvid": "BV1Tj2xznEae",
+          "title": "【导演大师】短漫剧全自动打斗Skill：拳脚、刀剑、斗法、打斗节奏，全自动轻松搞定！ 导演大师-短漫剧全流程制作工作台，含全套SKill",
+          "duration": "04:40",
+          "url": "https://www.bilibili.com/video/BV1Tj2xznEae/",
+          "embed": "https://player.bilibili.com/player.html?bvid=BV1Tj2xznEae&high_quality=1&danmaku=0",
+          "cover": "videos/bilibili/BV1Tj2xznEae.webp",
+          "created": 1798708282,
+          "play": 691
+        },
+        {
+          "bvid": "BV1gr2kzMELw",
+          "title": "【导演大师】 Tela短漫剧工作台，提升画质小妙招-二采采样！ 导演大师-短漫剧全流程制作工作台，含全套SKill，超低显存自动化做漫剧，只需要花点电费！",
+          "duration": "04:43",
+          "url": "https://www.bilibili.com/video/BV1gr2kzMELw/",
+          "embed": "https://player.bilibili.com/player.html?bvid=BV1gr2kzMELw&high_quality=1&danmaku=0",
+          "cover": "videos/bilibili/BV1gr2kzMELw.webp",
+          "created": 1798604237,
+          "play": 1564
+        },
+        {
+          "bvid": "BV1ov2WzbEPN",
+          "title": "【导演大师】 通过Muse生成视频的配置和使用方法！ 导演大师-短漫剧全流程制作工作台，含全套SKill，超低显存自动化做漫剧 ！",
+          "duration": "02:36",
+          "url": "https://www.bilibili.com/video/BV1ov2WzbEPN/",
+          "embed": "https://player.bilibili.com/player.html?bvid=BV1ov2WzbEPN&high_quality=1&danmaku=0",
+          "cover": "videos/bilibili/BV1ov2WzbEPN.webp",
+          "created": 1798428980,
+          "play": 1632
+        },
+        {
+          "bvid": "BV14bSTzgECk",
+          "title": "Tela短漫剧工作台重磅发布，全套短漫剧SKill，超低显存自动化做漫剧，只需要花点电费！",
+          "duration": "08:41",
+          "url": "https://www.bilibili.com/video/BV14bSTzgECk/",
+          "embed": "https://player.bilibili.com/player.html?bvid=BV14bSTzgECk&high_quality=1&danmaku=0",
+          "cover": "videos/bilibili/BV14bSTzgECk.webp",
+          "created": 1798191401,
+          "play": 4349
+        },
+        {
+          "bvid": "BV1DVUQzNE7w",
+          "title": "【导演大师】 调用第三方MinimaxH3的API生成视频的方法！ 导演大师-从选题、剧本、分镜、提示词到视频的全流程导演专用Agent智能体！",
+          "duration": "02:50",
+          "url": "https://www.bilibili.com/video/BV1DVUQzNE7w/",
+          "embed": "https://player.bilibili.com/player.html?bvid=BV1DVUQzNE7w&high_quality=1&danmaku=0",
+          "cover": "videos/bilibili/BV1DVUQzNE7w.webp",
+          "created": 1798016489,
+          "play": 1453
+        },
+        {
+          "bvid": "BV14iUUzXE73",
+          "title": "【导演大师】 调用MinimaxH3官方API的方法，明码标价，按量计费！ 导演大师-从选题、剧本、分镜、提示词到视频的全流程导演专用Agent智能体！",
+          "duration": "03:19",
+          "url": "https://www.bilibili.com/video/BV14iUUzXE73/",
+          "embed": "https://player.bilibili.com/player.html?bvid=BV14iUUzXE73&high_quality=1&danmaku=0",
+          "cover": "videos/bilibili/BV14iUUzXE73.webp",
+          "created": 1798006567,
+          "play": 1229
         }
       ]
     }
